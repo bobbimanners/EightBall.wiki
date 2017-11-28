@@ -40,6 +40,6 @@ Here is the well-known Sieve of Eratosthenes algorithm for finding prime numbers
       endif                                                                       
     endfor                                                                        
     pr.msg "."                                                                    
-  return 0                                                                        
+    return 0                                                                        
                                                                                 
   
