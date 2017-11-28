@@ -1,10 +1,47 @@
-EightBall supports most of C's arithmetic, logical and bitwise operators.
+EightBall supports most of C's arithmetic, logical and bitwise operators.  They have the same precedence as in C as well.
+EightBall also implements 'star operators' for pointer dereferencing which will also be familiar to C programmers.
 
 ### Arithmetic
-...
+* Addition: binary +
+* Subtraction: binary -
+* Multiplication: binary *
+* Division: binary /
+* Modulus: binary %
+* Power: binary ^
+* Negation: unary prefix -
 
 ### Logical
-...
+* Logical equality: binary ==
+* Logical inequality: binary !=
+* Logical greater-than: binary >
+* Logical greater-than-or-equal: binary >=
+* Logical less-than: binary <
+* Logical less-than-or-equal: binary <=
+* Logical and: binary &&
+* Logical or: binary ||
+* Logical not: unary !
 
 ### Bitwise
-...
+* Bitwise and: binary &
+* Bitwise or: binary |
+* Left shift: binary <<
+* Right shift: binary >>
+* Bitwise not: unary prefix ~
+
+### 'Star Operators'
+EightBall provides two 'star operators' which dereference pointers in a manner similar to the C star operator.  One of these (`*`) operates on word values, the other (`^`) operates on byte values.  Each of the operators may be used both for reading and writing through pointers.
+
+Here is an example of a pointer to a word value:
+
+    word val = 0;     ' Real value stored here
+    word addr = &val; ' Now addr points to val
+    *addr = 123;      ' Now val is 123
+    pr.dec *addr;     ' Recover the value via the pointer
+    pr.nl
+
+Here is an example using a pointer to byte.  This is similar to `PEEK` and `POKE` in BASIC.
+
+    word addr = $c000; ' addr points to hex $c000
+    byte val = ^addr;  ' Read value from $c000 (PEEK)
+    ^val = 0;          ' Set value at $c000 to zero (POKE)
+
