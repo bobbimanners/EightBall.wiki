@@ -1,7 +1,5 @@
 ## The Eight Bit Algorithmic Language for Apple II, Commodore 64 and VIC 20
 
-**Full documentation will appear here in due course.**
-
 ### What is EightBall?
 EightBall is an interpreter for a novel structured programming language.  It runs on a number of 6502-based vintage systems and may also be compiled as a 32 bit Linux executable.
 
