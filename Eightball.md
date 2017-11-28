@@ -12,7 +12,7 @@ EightBall tries to form a balance of the following qualities, in 20K or so of 65
 * ... While providing powerful language primitives and encapsulation in subroutines, allowing the language to be extended by writing EightBall routines
 * When in doubt, do it in a similar way to C!
 
-EightBall resembles and interpreted C.
+EightBall resembles an interpreted C.
 
 ### Supported Systems
 The following 6502-based systems are currently supported:
