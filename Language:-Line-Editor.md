@@ -1,6 +1,8 @@
 ## Line Editor
 Eightball includes a simple line editor for editing program text.  Programs are saved to disk in plain text format (ASCII on Apple II, PETSCII on CBM).
 
+Editor commands start with the colon character (:).
+
 ### Load from Disk
 To load a new source file from disk, use the `:r` 'read' command:
 
@@ -56,3 +58,4 @@ To show a range of lines:
 
     :l0-20
 
+(The command is the letter Ell, not the number 1!)
