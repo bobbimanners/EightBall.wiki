@@ -67,3 +67,8 @@ Here is an example using a pointer to byte.  This is similar to `PEEK` and `POKE
     byte val = ^addr;  ' Read value from $c000 (PEEK)
     ^val = 0;          ' Set value at $c000 to zero (POKE)
 
+## Parenthesis
+Parenthesis may be used to control the order of evaluation, for example:
+
+    pr.dec (10+2)*3;   ' Prints 36
+    pr.dec 10+2*3      ' Prints 16
