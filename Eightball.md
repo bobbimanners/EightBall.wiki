@@ -3,6 +3,17 @@
 ### What is EightBall?
 EightBall is an interpreter for a novel structured programming language.  It runs on a number of 6502-based vintage systems and may also be compiled as a 32 bit Linux executable.
 
+### Design Philosophy
+EightBall tries to form a balance of the following qualities, in 20K or so of 6502 code:
+* Statically typed
+* Provides facilities which encourage structured programming ...
+* ... Yet makes it easy to fiddle with hardware (PEEK and POKE and bit twiddling)
+* Keep the language as simple and small as possible ...
+* ... While providing powerful language primitives and encapsulation in subroutines, allowing the language to be extended by writing EightBall routines
+* When in doubt, do it in a similar way to C!
+
+EightBall resembles and interpreted C.
+
 ### Supported Systems
 The following 6502-based systems are currently supported:
 * Apple II - EightBall runs under ProDOS and uses upper/lowercase text.  It should run on 64K Apple IIe, IIc or IIgs.  It can probably run on Apple II/II+ with an 80 column code, but this has not been tested.
