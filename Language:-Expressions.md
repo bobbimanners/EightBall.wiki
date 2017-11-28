@@ -32,16 +32,16 @@ EightBall also implements 'star operators' for pointer dereferencing which will 
 * Logical less-than: binary `<`
 * Logical less-than-or-equal: binary `<=`
 * Logical and: binary `&&`
-* Logical or: binary `||` (`##` on CBM)
+* Logical or: binary `||` (binary `##` on CBM)
 * Logical not: unary `!`
 
 ### Bitwise
 * Bitwise and: binary `&`
-* Bitwise or: binary `|` (`#` on CBM)
-* Bitwise xor: binary `^` (`@` on CBM)
+* Bitwise or: binary `|` (binary `#` on CBM)
+* Bitwise xor: binary `^` (binary `@` on CBM)
 * Left shift: binary `<<`
 * Right shift: binary `>>`
-* Bitwise not: unary prefix `~` (`.` on CBM)
+* Bitwise not: unary prefix `~` (unary prefix `.` on CBM)
 
 ### Address-of Operator
 The `&` prefix operator returns a pointer to a variable which may be used to read and write the variable's contents.  The operator may be applied to scalar variables, whole arrays and individual elements of arrays.
