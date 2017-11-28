@@ -9,6 +9,10 @@ The following 6502-based systems are currently supported:
 * Commodore 64 - EightBall should run on any C64.
 * Commodore VIC-20 - EightBall runs on a VIC-20 with 32K of additional RAM.
 
+### Getting Started
+There are executables and disk images available to download for Apple II, Commodore 64 and VIC-20.
+The language itself is documented in these wiki pages.  The best way to learn is to read example programs.
+
 ### Build Toolchain
 I am building EightBall using cc65 v2.15 on Ubuntu Linux.  Please let me know if you need help with compilation.
 
