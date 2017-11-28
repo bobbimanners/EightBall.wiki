@@ -86,10 +86,21 @@ Here is an example of a function which takes a regular variable and an array:
 
 This may be invoked like this:
 
-   word n = 10
-   byte A[n] = 99
-   call clearArray(A, n)
+    word n = 10
+    byte A[n] = 99
+    call clearArray(A, n)
 
 Note that the size of the array is not specified in the subroutine definition - any size array may be passed.  Note also that the corresponding argument in the `call` is simply the array name (no [] or other annotation is permitted.)
 
 This mechanism effectively passes a pointer to the array contents 'behind the scenes'.
+
+### End Statement
+The `end` statement marks the normal end of execution.  This is often used to stop the flow of execution running off the end of the main program and into the subroutines (which causes an error):
+
+    call foo()
+    pr.msg "Done!"; pr.nl
+    end
+    sub foo()
+      pr.msg "foo"; pr.nl
+    return 0
+
