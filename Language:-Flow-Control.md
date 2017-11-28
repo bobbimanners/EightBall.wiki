@@ -27,3 +27,13 @@ These are quite flexible, for example:
       bytes = bytes + 1
     endwhile
 
+### End
+The `end` statement marks the normal end of execution.  This is often used to stop the flow of execution running off the end of the main program and into the subroutines (which causes an error):
+
+    call foo()
+    pr.msg "Done!"; pr.nl
+    end
+    sub foo()
+      pr.msg "foo"; pr.nl
+    return 0
+
