@@ -54,4 +54,42 @@ Could be used in an expression like this:
 
 Functions may invoke themselves recursively (but you will run out of stack quite fast!)
 
-### Passing 
+### Passing by Reference
+
+Passing by reference allows a subroutine to modify a value passed to it.  EightBall does this using pointers, in a manner that will be familiar to C programmers.  Here is `adder` implemented using this pattern:
+
+    sub adder(word a, word b, word resptr)
+      *resptr = a+b
+    return 0
+
+Then to call it:
+
+    word result
+    call adder(10, 20, &result)
+
+This code takes the address of variable `result` using the ampersand operator and passes it to subroutine `adder` as `resptr`.  The subroutine then uses the star operator to write the result of the addition of the first two arguments (10 + 20 in this example) to the word pointed to by `resptr`.
+
+Unlike C, there are no special pointer types.  Pointers must be stored in a `word` variable, since they do not fit in a `byte`.
+
+### Passing an Array by Reference
+
+It is frequently useful to pass an array into a subroutine.  It is not very useful to use pass by value for arrays, since this may mean copying a large object onto the stack.  For these reasons, EightBall implements a special pass by reference mode for array variables, which operates in a manner similar to C.
+
+Here is an example of a function which takes a regular variable and an array:
+
+    sub clearArray(byte arr[], word sz)
+      word i = 0
+      for i = 0 : sz-1
+        arr[i] = 0
+      endfor
+    return 0
+
+This may be invoked like this:
+
+   word n = 10
+   byte A[n] = 99
+   call clearArray(A, n)
+
+Note that the size of the array is not specified in the subroutine definition - any size array may be passed.  Note also that the corresponding argument in the `call` is simply the array name (no [] or other annotation is permitted.)
+
+This mechanism effectively passes a pointer to the array contents 'behind the scenes'.
