@@ -4,7 +4,7 @@ Only console I/O is supported at present.  File I/O is planned for a later relea
 ### pr.msg
 Prints a literal string to the console:
 
-   pr.msg "Hello world"
+    pr.msg "Hello world"
 
 ### pr.dec
 Prints an unsigned decimal value to the console:
@@ -14,22 +14,22 @@ Prints an unsigned decimal value to the console:
 ### pr.dec.s
 Prints a signed decimal value to the console:
 
-   pr.dec.s 12-101
+    pr.dec.s 12-101
 
 ### pr.hex
 Prints a hexadecimal value to the console (prefixed with '$'):
 
-   pr.hex 1234
+    pr.hex 1234
 
 ### pr.nl
 Prints a newline to the console:
 
-   pr.nl
+    pr.nl
 
 ### pr.str
 Prints a byte array as a string to the console.  The string is null terminated (so printing stops at the first 0 character):
 
-   pr.str A; ' A is a byte array
+    pr.str A; ' A is a byte array
 
 ## Console Input
 
