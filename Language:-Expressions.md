@@ -11,7 +11,8 @@ or hex:
     word w = $face
 
 ## Operators
-EightBall supports most of C's arithmetic, logical and bitwise operators.  They have the same precedence as in C as well.
+EightBall supports most of C's arithmetic, logical and bitwise operators.  They have the same precedence as in C as well.  Since the Commodore machines do not have all the ASCII character, some substitutions have been made (shown in parenthesis below.)
+
 EightBall also implements 'star operators' for pointer dereferencing which will also be familiar to C programmers.
 
 ### Arithmetic
@@ -31,15 +32,16 @@ EightBall also implements 'star operators' for pointer dereferencing which will 
 * Logical less-than: binary `<`
 * Logical less-than-or-equal: binary `<=`
 * Logical and: binary `&&`
-* Logical or: binary `||`
+* Logical or: binary `||` (`##` on CBM)
 * Logical not: unary `!`
 
 ### Bitwise
 * Bitwise and: binary `&`
-* Bitwise or: binary `|`
+* Bitwise or: binary `|` (`#` on CBM)
+* Bitwise xor: binary `^` (`@` on CBM)
 * Left shift: binary `<<`
 * Right shift: binary `>>`
-* Bitwise not: unary prefix `~`
+* Bitwise not: unary prefix `~` (`.` on CBM)
 
 ### Address-of Operator
 The `&` prefix operator returns a pointer to a variable which may be used to read and write the variable's contents.  The operator may be applied to scalar variables, whole arrays and individual elements of arrays.
