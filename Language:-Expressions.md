@@ -1,32 +1,45 @@
+## Constants
+Constants may be decimal:
+
+    byte a = 10
+    word w = 65535
+    word q = -1
+
+or hex:
+
+    byte a = $0a
+    word w = $face
+
+## Operators
 EightBall supports most of C's arithmetic, logical and bitwise operators.  They have the same precedence as in C as well.
 EightBall also implements 'star operators' for pointer dereferencing which will also be familiar to C programmers.
 
 ### Arithmetic
-* Addition: binary +
-* Subtraction: binary -
-* Multiplication: binary *
-* Division: binary /
-* Modulus: binary %
-* Power: binary ^
-* Negation: unary prefix -
+* Addition: binary `+`
+* Subtraction: binary `-`
+* Multiplication: binary `*`
+* Division: binary `/`
+* Modulus: binary `%`
+* Power: binary `^`
+* Negation: unary prefix `-`
 
 ### Logical
-* Logical equality: binary ==
-* Logical inequality: binary !=
-* Logical greater-than: binary >
-* Logical greater-than-or-equal: binary >=
-* Logical less-than: binary <
-* Logical less-than-or-equal: binary <=
-* Logical and: binary &&
-* Logical or: binary ||
-* Logical not: unary !
+* Logical equality: binary `==`
+* Logical inequality: binary `!=`
+* Logical greater-than: binary `>`
+* Logical greater-than-or-equal: binary `>=`
+* Logical less-than: binary `<`
+* Logical less-than-or-equal: binary `<=`
+* Logical and: binary `&&`
+* Logical or: binary `||`
+* Logical not: unary `!`
 
 ### Bitwise
-* Bitwise and: binary &
-* Bitwise or: binary |
-* Left shift: binary <<
-* Right shift: binary >>
-* Bitwise not: unary prefix ~
+* Bitwise and: binary `&`
+* Bitwise or: binary `|`
+* Left shift: binary `<<`
+* Right shift: binary `>>`
+* Bitwise not: unary prefix `~`
 
 ### 'Star Operators'
 EightBall provides two 'star operators' which dereference pointers in a manner similar to the C star operator.  One of these (`*`) operates on word values, the other (`^`) operates on byte values.  Each of the operators may be used both for reading and writing through pointers.
