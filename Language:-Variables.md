@@ -13,7 +13,7 @@ The first four letters of the variable name are significant, any letters after t
 
 Arrays of byte and word may be declared as follows.  The mandatory initializer is used to initialize all elements:
 
-    word myArray[100] = 1;
-    byte storage[10] = 0;
+    word myArray[100] = 1
+    byte storage[10] = 0
 
 At present, only 1D arrays are supported, but this will be expanded in future releases.
