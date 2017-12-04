@@ -74,3 +74,33 @@ Parenthesis may be used to control the order of evaluation, for example:
 
     pr.dec (10+2)*3;   ' Prints 36
     pr.dec 10+2*3;     ' Prints 16
+
+## Operator Precedence
+
+| Precedence Level | Operators          | Example  | Example CBM |
+| ---------------- | ------------------ | -------- | ----------- |
+| 11 (Highest)     | Prefix Plus        | +a       |             |
+|                  | Prefix Minus       | -a       |             |
+|                  | Prefix Star        | *a       |             |
+|                  | Prefix Caret       | ^a       |             |
+|                  | Prefix Logical Not | !a       |             |
+|                  | Prefix Bitwise Not | ~a       | .a          |
+| 10               | Power of           | a ^ b    |             |
+|                  | Divide             | a / b    |             |
+|                  | Multiply           | a * b    |             |
+|                  | Modulus            | a % b    |             |
+| 9                | Add                | a + b    |             |
+|                  | Subtract           | a - b    |             |
+| 8                | Left Shift         | a << b   |             |
+|                  | Right Shift        | a >> b   |             |
+| 7                | Greater Than       | a > b    |             |
+|                  | Greater Than Equal | a >= b   |             |
+|                  | Less Than          | a < b    |             |
+|                  | Less Than Equal    | a <= b   |             |
+| 6                | Equality           | a == b   |             |
+|                  | Inequality         | a != b   |             |
+| 5                | Bitwise And        | a & b    |             |
+| 4                | Bitwise Xor        | a ! b    |             |
+| 3                | Bitwise Or         | a \|  b  | a # b       |
+| 2                | Logical And        | a && b   |             |
+| 1 (Lowest)       | Logical Or         | a \|\| b | a ## b      |
