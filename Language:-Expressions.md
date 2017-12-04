@@ -38,7 +38,7 @@ EightBall also implements 'star operators' for pointer dereferencing which will 
 ### Bitwise
 * Bitwise and: binary `&`
 * Bitwise or: binary `|` (binary `#` on CBM)
-* Bitwise xor: binary `^` (binary `@` on CBM)
+* Bitwise xor: binary `!`
 * Left shift: binary `<<`
 * Right shift: binary `>>`
 * Bitwise not: unary prefix `~` (unary prefix `.` on CBM)
