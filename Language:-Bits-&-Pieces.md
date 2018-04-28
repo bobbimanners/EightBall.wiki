@@ -5,6 +5,14 @@ Simple:
 
 Program runs until it hits an `end` statement, an error occurs or it is interrupted by the user.
 
+## Compile Stored Program
+
+    comp
+
+The program in memory is compiled to EightBall VM bytecode.  This is written to a file `bytecode`.
+
+The `bytecode` file may be executed using the EightBall Virtual Machine that is part of this package.
+
 ## Quit EightBall
 Easy:
 
