@@ -14,6 +14,8 @@ A subroutine may have more than one `return` statement returning a numeric value
       return 2
     endsub
 
+If the flow of execution hits the `endsub` then 0 is returned to the caller.
+
 ### Simple Subroutine Invocation
 
 The subroutine above can be called as follows:
