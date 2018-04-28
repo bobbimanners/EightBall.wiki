@@ -10,6 +10,6 @@ This example shows how EightBall can support recursion.  I should point out that
       else
         return val * fact(val-1)
       endif
-    return -1 ; ' Never get here
+    endsub
 
 `fact(3)` calls `fact(2)`, which calls `fact(1)`, then finally `fact(0)`.
