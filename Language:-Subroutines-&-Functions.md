@@ -4,9 +4,15 @@ EightBall allows named subroutines to be defined, for example:
 
     sub myFirstSubroutine()
       pr.msg "Hello"; pr.nl
-    return 0
+    endsub
 
-All subroutines must return a value using the `return` statement.  A subroutine may have more than one `return` statement.
+All subroutines must end with `endsub` statement.
+
+A subroutine may have more than one `return` statement returning a numeric value:
+
+    sub mySecondSubroutine()
+      return 2
+    endsub
 
 ### Simple Subroutine Invocation
 
