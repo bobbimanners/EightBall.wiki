@@ -22,7 +22,9 @@ Here is how to use the compiler:
 - Debug using the interpreter (`run` command).
 - When it seems to work work okay, you can compile with the `comp` command.
 
-The compiler will dump an assembly-style listing to the console and also write the VM bytecode to a binary file called `bytecode`.
+The compiler will dump an assembly-style listing to the console and also write the VM bytecode to a binary file called `bytecode`.  If all goes well, no inscrutable error messages will be displayed.
+
+Then you can run the VM program for your platform.  It will load the bytecode from the file `bytecode` and execute it.  Running compiled code under the Virtual Machine is much faster than the interpreter (and also more memory efficient.)
 
 ## VM Internals
 
