@@ -5,7 +5,7 @@ Here is the well-known Sieve of Eratosthenes algorithm for finding prime numbers
     ' Globals                                                                       
     byte nr = 10                                                                    
     word n = nr * nr                                                                
-    byte A[n] = 1                                                                   
+    byte A[100] = 1 ' Has to be a literal                                                                   
                                                                                 
     pr.msg "Sieve of Eratosthenes ..."; pr.nl                                       
     call doall()                                                                    
@@ -14,7 +14,7 @@ Here is the well-known Sieve of Eratosthenes algorithm for finding prime numbers
     sub doall()                                                                     
       call sieve()                                                                  
       call printresults()                                                           
-    return 0                                                                        
+    endsub                                                                       
                                                                                 
     sub sieve()                                                                     
       word i = 0; word j = 0                                                        
@@ -27,7 +27,7 @@ Here is the well-known Sieve of Eratosthenes algorithm for finding prime numbers
           endwhile                                                                  
         endif                                                                       
       endfor                                                                        
-    return 0                                                                        
+    endsub                                                                        
                                                                                 
     sub printresults()                                                              
       word i = 0                                                                    
@@ -40,6 +40,6 @@ Here is the well-known Sieve of Eratosthenes algorithm for finding prime numbers
       endif                                                                       
     endfor                                                                        
     pr.msg "."                                                                    
-    return 0                                                                        
+    endsub                                                                        
                                                                                 
   
