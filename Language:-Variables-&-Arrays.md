@@ -20,6 +20,8 @@ Arrays of byte and word may be declared as follows.  The mandatory initializer i
 
 **_At present, only 1D arrays are supported, but this will be expanded in future releases._**
 
+**Array dimensions must be literal constants. Expressions are not parsed in this case.**
+
 Array elements begin from 0, so the array `storage` above has elements from 0 to 9.
 
     storage[0] = 0;  ' First element
