@@ -5,10 +5,18 @@ Note that the `goto` statement is not supported!
 ### Conditionals
 Syntax is as follows:
 
+    if z == 16
+      pr.msg "Sweet sixteen!"
+      pr.nl
+    endif
+Or, with the optional `else` clause:
+
     if x < 2
-      pr.msg "okay"; pr.nl
+      pr.msg "okay"
+      pr.nl
     else
       pr.msg "too many"; pr.nl
+      ++toomany;
     endif
 
 ### For Loops
