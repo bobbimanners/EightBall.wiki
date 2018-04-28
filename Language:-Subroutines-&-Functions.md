@@ -26,9 +26,9 @@ When `myFirstSubroutine` hits a `return` statement, the flow of execution will r
 
 Each subroutine has its own local variable scope.  If a local variable is declared with the same name as a global variable, the global will not be available within the scope of the subroutine.  When the subroutine returns, the local variables are destroyed.
 
-    sub mySecondSubroutine()
+    sub myThirdSubroutine()
       word w[10] = 0;  ' Local array
-    return 0
+    endsub
 
 ### Argument Passing
 
@@ -36,7 +36,8 @@ Subroutines may take `byte` or `word` arguments, using the following syntax:
 
     sub withArgs(byte flag, word val1, word val2)
       ' Do stuff
-    return 0
+      return 0
+    endsub
 
 This could be called as follows:
 
@@ -52,7 +53,8 @@ Argument passing is by value, which means that `withArgs` can modify `flag`, `va
 Subroutines may be invoked within an expression.  For example, the following subroutine:
 
     sub adder(word a, word b)
-    return a+b
+      return a+b
+    endsub
 
 Could be used in an expression like this:
 
@@ -66,7 +68,7 @@ Passing by reference allows a subroutine to modify a value passed to it.  EightB
 
     sub adder(word a, word b, word resptr)
       *resptr = a+b
-    return 0
+    endsub
 
 Then to call it:
 
@@ -79,6 +81,8 @@ Unlike C, there are no special pointer types.  Pointers must be stored in a `wor
 
 ### Passing an Array by Reference
 
+Warning: THIS IS NOT CURRENTLY IMPLEMENTED IN THE COMPILER - ONLY THE INTERPRETER.
+
 It is frequently useful to pass an array into a subroutine.  It is not very useful to use pass by value for arrays, since this may mean copying a large object onto the stack.  For these reasons, EightBall implements a special pass by reference mode for array variables, which operates in a manner similar to C.
 
 Here is an example of a function which takes a regular variable and an array:
@@ -88,7 +92,7 @@ Here is an example of a function which takes a regular variable and an array:
       for i = 0 : sz-1
         arr[i] = 0
       endfor
-    return 0
+    endsub
 
 This may be invoked like this:
 
@@ -108,5 +112,5 @@ The `end` statement marks the normal end of execution.  This is often used to st
     end
     sub foo()
       pr.msg "foo"; pr.nl
-    return 0
+    endsub
 
