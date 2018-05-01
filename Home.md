@@ -1,3 +1,3 @@
 Welcome to the EightBall wiki!
 
-[[EightBall|EightBall]]
+[[EightBall|Eightball]]
