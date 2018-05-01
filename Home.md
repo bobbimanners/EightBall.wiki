@@ -1,4 +1,4 @@
 Welcome to the EightBall wiki!
 
 - [[EightBall|Eightball]]
-- [[Language: Variables & Arrays|Variables and arrays]]
+- [[Language: Variables and Arrays|Variables & arrays]]
