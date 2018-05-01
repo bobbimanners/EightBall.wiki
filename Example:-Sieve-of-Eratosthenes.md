@@ -32,14 +32,14 @@ Here is the well-known Sieve of Eratosthenes algorithm for finding prime numbers
     sub printresults()                                                              
       word i = 0                                                                    
       for i = 2 : (n - 1)                                                           
-      if A[i]                                                                     
-        if i > 2                                                                  
-          pr.msg ", "                                                             
-        endif                                                                     
-        pr.dec i                                                                  
-      endif                                                                       
-    endfor                                                                        
-    pr.msg "."                                                                    
+        if A[i]                                                                     
+          if i > 2                                                                  
+            pr.msg ", "                                                             
+          endif                                                                     
+          pr.dec i                                                                  
+        endif                                                                       
+      endfor                                                                        
+      pr.msg "."                                                                    
     endsub                                                                        
                                                                                 
   
