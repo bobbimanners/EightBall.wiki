@@ -1,3 +1,1 @@
-Welcome to the EightBall wiki!
-
-[[EightBall|Eightball]]
+I have moved all the EightBall documentation to README.md.
