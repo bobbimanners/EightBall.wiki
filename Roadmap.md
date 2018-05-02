@@ -2,6 +2,7 @@
 
 ## Near-Term
 - Finish compiler implementation (parity with interpreter features)
+  - Improve allocation for `callsbegin` / `subsbegin` lists so they are allocated at opposite end of the arena to the source code.  This makes it trivial to free them afterwards.
   - Array pass by reference
   - Work out how to evaluate expressions with only constants within the compiler so array dimensions no longer need to be literal constants
 - Write a non-trivial app in EightBall to discover the pain points
