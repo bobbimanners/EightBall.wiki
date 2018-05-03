@@ -5,7 +5,6 @@ This is where I keep track of what to do next ...
 ## Near-Term
 - Finish compiler implementation (parity with interpreter features)
   - Array pass by reference
-  - Work out how to evaluate expressions with only constants within the compiler so array dimensions no longer need to be literal constants.  Once I can do this for compiled code I can re-enable handing expressions as array dimensions in the interpreter also.
 - Write a non-trivial app in EightBall to discover the pain points
 
 ## Medium-Term
