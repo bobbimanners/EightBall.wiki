@@ -42,6 +42,7 @@ Future:
 LDI address
 STAWP           # Store and preserve on Eval Stack
 ```
+Similarly, repeated loads could be optimized into a single load and some `DUP`s.
 
 ## Long-Term
 - High performance VM
