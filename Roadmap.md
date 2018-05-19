@@ -3,12 +3,11 @@
 This is where I keep track of what to do next ...
 
 ## Near-Term
+- Compile direct from disk.  Would be nice to be able to compile Tetris on Apple II (rather than compile on Linux and run under Apple II EightBall VM.)
 - A way to pass string literals as subroutine arguments
-- Write a non-trivial app in EightBall to discover the pain points and the bugs that `unittest.8b` doesn't reveal.  **I am writing a version of Tetris for Apple II lo-res mode.**
 - Try to squeeze the interpreter / compiler code down a bit to save memory.
   - There is duplication that can be eliminated by reorganizing the logic and/or factoring out into functions.  For example, `getintvar()`/`setintvar()`.
   - Also, use preprocessor to allow compiler and/or interpreter to be disabled.
-  - Compile direct from disk?
 
 ## Medium-Term
 - Wishlist features:
