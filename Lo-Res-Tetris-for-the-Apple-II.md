@@ -1,6 +1,6 @@
 This is the biggest 'real' program I have written in EightBall so far.  I did this in order to show where EightBall needs improvement.  It runs quite nicely, but it is only *just* fast enough when running under the unoptimized reference VM.
 
-![Screenshot](https://raw.githubusercontent.com/bobbimanners/EightBall/master/tetris.png)
+![Screenshot](https://raw.githubusercontent.com/bobbimanners/EightBall/master/images/tetris.png)
 
 **Keys**
 - A: Left
