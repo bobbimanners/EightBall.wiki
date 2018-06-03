@@ -1,4 +1,4 @@
-I used the `sieve4.8b` script to benchmark EightBall.
+I used the `sieve.8b` script to benchmark EightBall.
 
 I set `sz` to 30 in order to compute the first 900 primes.
 
